@@ -1,4 +1,4 @@
-+ Depends on [libpointmatcher_ros](http://wiki.ros.org/libpointmatcher_ros)
++ Depends on [ethz-asl/libpointmatcher_ros](http://wiki.ros.org/libpointmatcher_ros)
 ```sh
 cd src
 catkin_init_workspace
